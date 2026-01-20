@@ -5,7 +5,6 @@ import { testData } from '../utils/testData';
  * Test Suite: American Web Loan Application
  *
  * Purpose: Validates the loan application form submission workflow
- * Author: QA Automation Team
  * Last Updated: 2026-01-20
  */
 
